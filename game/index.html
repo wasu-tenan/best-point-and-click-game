@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lantern Keeper's Last Night</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game-canvas" width="1280" height="720" aria-label="The Lantern Keeper's Last Night — a point and click game"></canvas>
+
+    <div id="dialogue-bar" role="button" aria-label="Dialogue. Click to continue.">
+      <span id="dialogue-speaker">Pak Daru</span>
+      <span id="dialogue-line">The lamp’s dark, Mira — and the Kala Senja is still out there.</span>
+    </div>
+
+    <div id="inventory-strip" aria-label="Inventory"></div>
+
+    <div id="hotspot-label" style="display:none"></div>
+
+    <div id="title-card">
+      <h1>The Lantern Keeper&rsquo;s<br>Last Night</h1>
+      <p class="hook">Tonight is Pak Daru&rsquo;s last night as keeper — the fishing boat <em>Kala Senja</em> is still out in the storm, and the lamp has gone dark. Light it before the tide turns.</p>
+      <p class="howto">Click to walk and use. Tab cycles hotspots, Enter activates, I selects an inventory item, Esc closes dialogue.</p>
+      <button id="begin-button" type="button">Begin the night</button>
+    </div>
+
+    <div id="win-banner" class="hidden">
+      <h2 id="win-title">YOU LIT THE LAST LIGHT</h2>
+      <p id="win-line"></p>
+      <p id="win-kindness"></p>
+      <p id="win-time"></p>
+      <button id="play-again" type="button">Play again</button>
+    </div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
